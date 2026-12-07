@@ -1,0 +1,171 @@
+{
+  "collected_on": "2026-11-28 (JST), live 18-core Apple M5 Pro (macOS 27.3 26C5047e, Apple Clang 21.0.0, AC Power, powermode=2, zero thermal throttling)",
+  "exp_a_neon_silicon_characterization": {
+    "method": "Exact zero-spill arm64 assembly (neon_probe_asm.S) + 1-cycle integer ADD chain for per-cluster frequency, with TPIDR_EL0 + CNTVCT_EL0 per-chunk cluster timing and THREAD_TIME_CONSTRAINT_POLICY (3 interleaved rounds)",
+    "operating_frequency_ghz": {
+      "n1_P_core": 4.58,
+      "n6_P_core": 4.229,
+      "n18_P_core": 4.232,
+      "n18_M_core_combined": 4.291,
+      "n18_M0": 4.301,
+      "n18_M1": 4.281,
+      "finding": "M-cores actually clock slightly HIGHER (4.291 GHz) than all-6 Super cores (4.232 GHz), refuting the 3.23 GHz 4-wide M-core hypothesis."
+    },
+    "n18_accumulator_sweep": {
+      "k1": {
+        "fp64_tot": 92.71,
+        "fp64_P": 5.01,
+        "fp64_M": 5.26,
+        "fp32_tot": 179.55,
+        "fp32_P": 9.77,
+        "fp32_M": 10.19
+      },
+      "k4": {
+        "fp64_tot": 362.22,
+        "fp64_P": 20.98,
+        "fp64_M": 19.77,
+        "fp32_tot": 722.89,
+        "fp32_P": 41.97,
+        "fp32_M": 39.5
+      },
+      "k8": {
+        "fp64_tot": 647.78,
+        "fp64_P": 34.46,
+        "fp64_M": 36.99,
+        "fp32_tot": 1299.68,
+        "fp32_P": 68.92,
+        "fp32_M": 74.09
+      },
+      "k12": {
+        "fp64_tot": 903.83,
+        "fp64_P": 48.06,
+        "fp64_M": 51.5,
+        "fp32_tot": 1806.56,
+        "fp32_P": 96.11,
+        "fp32_M": 102.9
+      },
+      "k16": {
+        "fp64_tot": 1008.03,
+        "fp64_P": 66.08,
+        "fp64_M": 51.24,
+        "fp32_tot": 2012.14,
+        "fp32_P": 132.12,
+        "fp32_M": 102.37
+      },
+      "k18": {
+        "fp64_tot": 1018.36,
+        "fp64_P": 67.72,
+        "fp64_M": 51.48,
+        "fp32_tot": 2042.58,
+        "fp32_P": 135.44,
+        "fp32_M": 102.96
+      },
+      "k20": {
+        "fp64_tot": 1020.97,
+        "fp64_P": 67.68,
+        "fp64_M": 51.48,
+        "fp32_tot": 2037.83,
+        "fp32_P": 135.35,
+        "fp32_M": 102.52
+      },
+      "k24": {
+        "fp64_tot": 904.13,
+        "fp64_P": 66.4,
+        "fp64_M": 42.38,
+        "fp32_tot": 1820.79,
+        "fp32_P": 132.8,
+        "fp32_M": 85.98
+      },
+      "k28": {
+        "fp64_tot": 878.29,
+        "fp64_P": 61.45,
+        "fp64_M": 42.91,
+        "fp32_tot": 1792.97,
+        "fp32_P": 123.12,
+        "fp32_M": 88.21
+      }
+    },
+    "key_conclusions": [
+      "M-cores are symmetric 3-wide 128-bit FMA pipelines (12.00 FP64 / 24.00 FP32 FLOP/cycle at 4.291 GHz = 51.48 / 102.96 GFLOP/s/core, exact 2.000x ratio) that saturate completely by k=12 accumulators.",
+      "Super cores are symmetric 4-wide 128-bit FMA pipelines (16.00 FP64 / 32.00 FP32 FLOP/cycle at 4.232 GHz = 67.72 / 135.44 GFLOP/s/core, exact 2.000x ratio). At k=16, Super cores incur a -2.5% frontend bubble (66.08 vs 67.72) except at loop alignment mod64==60 (67.50); k=18-20 completely eliminates this bubble at all alignments.",
+      "True 18-core M5 Pro NEON peak at k=18-20 is 1,021.0 GFLOP/s FP64 (+7.7% above the unhoisted 16-accumulator baseline of 948.3) and 2,042.6 GFLOP/s FP32 (+2.2% above 1,999.3).",
+      "Unlike Apple M2 (where k=20-28 stayed flat), on Apple M5 Pro k=24 and k=28 REGRESS sharply on M-cores (-17.7%, 51.48 -> 42.38 GFLOP/s) and Super cores (-9.2% at k=28), making k=18-20 the exact M5 Pro optimum."
+    ]
+  },
+  "exp_a2_root_cause_of_2_28x_mcore_anomaly": {
+    "summary": "Live M5 Pro bisect (5-round interleaved + NEON_INNER 100k..5M sweep + 32-offset link padding) proved the 2.281x M-core FP32/FP64 anomaly observed with an unhoisted 16-accumulator loop (948.3 GFLOP/s FP64, +45.3/M-core) is a benchmark-harness codegen/dispatch artifact, NOT silicon asymmetry.",
+    "interleaved_5round_bisect_n18_fp64": {
+      "unhoisted_16acc_baseline": 947.56,
+      "bisect_no_locals_reload_w_fp32": 935.78,
+      "split_phase_only": 924.0,
+      "var_flip_if_f64_first": 939.49,
+      "var_isb_inside_loop": 970.59,
+      "var_nof32_branch_keep_if": 988.65,
+      "split_direct_f64": 988.64,
+      "orig_plus_1line_fp32_local": 988.74,
+      "split_fp32_only_1line_hoist": 1001.07,
+      "all_patched_inner100k": 1008.5
+    },
+    "neon_inner_decay_curve_corrected_gflops": {
+      "100000": {
+        "reload": 917.76,
+        "hoist": 991.11,
+        "ratio": 1.0799
+      },
+      "500000": {
+        "reload": 937.45,
+        "hoist": 1000.94,
+        "ratio": 1.0677
+      },
+      "1000000": {
+        "reload": 948.71,
+        "hoist": 986.59,
+        "ratio": 1.0399
+      },
+      "2000000": {
+        "reload": 968.67,
+        "hoist": 1004.51,
+        "ratio": 1.037
+      },
+      "5000000": {
+        "reload": 1000.94,
+        "hoist": 993.25,
+        "ratio": 0.9923
+      }
+    },
+    "link_padding_control": "Sweeping all 32 mod-128 link-time offsets (pad 0..124 B) on the unhoisted baseline stayed flat at 931.1-947.1 GFLOP/s, proving pure link alignment did not cause the M-core drop. Simply hoisting `bool fp32_local = w->fp32;` outside the measurement while-loop (eliminating the untaken FP32 call inside the FP64 loop) restores 18-core FP64 from 947.6 to 1,001.7 GFLOP/s (+5.7% overall, +10% per M-core)."
+  },
+  "exp_c_live_m5_harness_fixes_and_mantissa": {
+    "thread_time_constraint_policy_m5_18core": {
+      "orig_window_ms_medians": "260.6-261.5 ms (max 269.8 ms)",
+      "orig_warmup_ms_medians": "89.8-91.7 ms",
+      "orig_readiness_ms_max": "20.15 ms",
+      "patched_window_ms_medians": "250.005-250.008 ms (max 250.009 ms, <9 us error)",
+      "patched_warmup_ms_medians": "80.005-80.006 ms",
+      "patched_readiness_ms": "0.64-1.21 ms (SME/FP32) and 8.4-10.3 ms (FP64 NEON)"
+    },
+    "ldiag_next_bucket_counter": {
+      "fp32_sme_ui_1": {
+        "orig_diag": 2185.1,
+        "patched_diag": 2186.03
+      },
+      "fp32_sme_ui_18": {
+        "orig_diag": 3238.66,
+        "patched_diag": 3238.39,
+        "max_clk_diff_ns": "207 -> 125 ns"
+      }
+    },
+    "nontrivial_sme_mantissa": {
+      "operands": "1.1234567890123456 * 0.8901103773584906 (FP64) / 1.1234567f * 0.8901104f (FP32) vs 1.0 * 1.0",
+      "diffs_pct": {
+        "fp64_1": -0.021,
+        "fp64_13": 0.037,
+        "fp64_18": -0.001,
+        "fp32_1": -0.011,
+        "fp32_13": 0.0,
+        "fp32_18": -0.009
+      },
+      "finding": "Zero measurable effect (+/-0.04%), ruling out trivial-mantissa power/clock inflation on M5 Pro SME."
+    }
+  }
+}

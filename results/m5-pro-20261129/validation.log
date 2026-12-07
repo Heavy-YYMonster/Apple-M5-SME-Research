@@ -1,0 +1,13 @@
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.3.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+rm -rf build
+NEON bounded chunk test passed
+SME FP32 ABI, zero-iteration, warmup-clamp, and lazy ZA save tests passed
+SME FP64 ABI, zero-iteration, warmup-clamp, and lazy ZA save tests passed
+CLI, clean-build JSON, accounting, readiness, and failure-path tests passed
+FP64 19 unique default cases passed
+FP32 19 unique default cases passed
+Binary SHA256:
+da143cce07bdfe77ec75d7dddb61914776f18b8cc06866ac13deb9ea9ad368fc  build/bench_m5_sme_clusters

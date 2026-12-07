@@ -1,0 +1,300 @@
+{
+  "generated_jst": "2026-12-01T21:58:36+09:00",
+  "total_records": 24,
+  "seconds": 60,
+  "rounds": 3,
+  "by_precision": {
+    "FP32": {
+      "self-elect": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 4661.483044935,
+          "mean": 4667.503309047667,
+          "min": 4644.56568922,
+          "max": 4696.461192988,
+          "ci95": [
+            4644.56568922,
+            4696.461192988
+          ]
+        },
+        "sme_gflops_median": 3026.625269102,
+        "neon_gflops_median": 1634.857775833,
+        "first_5s_gflops_median": 4733.268427,
+        "last_5s_gflops_median": 4659.1874464,
+        "steady_gflops_median": 4649.771715,
+        "drift_pct": {
+          "median": -1.5961701323235136,
+          "min": -3.098819153448353,
+          "max": -0.31574860596948484
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 80.41269363887312,
+          "soc_w_median": 79.85850405790727,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 58.371780187052465,
+          "gflops_per_soc_w_mean": 58.05148755593293,
+          "super_mhz_mean": 4199.9661582305125,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 433
+          }
+        }
+      },
+      "static-3+15": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 3955.493414738,
+          "mean": 3961.023872074,
+          "min": 3950.50914648,
+          "max": 3977.069055004,
+          "ci95": [
+            3950.50914648,
+            3977.069055004
+          ]
+        },
+        "sme_gflops_median": 2307.806651886,
+        "neon_gflops_median": 1647.686762853,
+        "first_5s_gflops_median": 4024.6112042,
+        "last_5s_gflops_median": 3970.2959754000003,
+        "steady_gflops_median": 3951.748644,
+        "drift_pct": {
+          "median": -1.6322737741316493,
+          "min": -2.1560860912339597,
+          "max": -0.9872172839715251
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 76.66458600619329,
+          "soc_w_median": 76.54045525458217,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 51.6784673096284,
+          "gflops_per_soc_w_mean": 51.6671156043788,
+          "super_mhz_mean": 4236.974656001962,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 441
+          }
+        }
+      },
+      "static-4+14": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 4197.326993561,
+          "mean": 4187.087158767,
+          "min": 4135.06948724,
+          "max": 4228.8649955,
+          "ci95": [
+            4135.06948724,
+            4228.8649955
+          ]
+        },
+        "sme_gflops_median": 2661.738892175,
+        "neon_gflops_median": 1535.588101386,
+        "first_5s_gflops_median": 4226.3533052,
+        "last_5s_gflops_median": 4213.2543132,
+        "steady_gflops_median": 4200.058447,
+        "drift_pct": {
+          "median": -1.4351437492838686,
+          "min": -1.9856583648737456,
+          "max": -0.1968413665219201
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 75.87061773035376,
+          "soc_w_median": 76.27881961742234,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 55.02611360024659,
+          "gflops_per_soc_w_mean": 55.20773421435924,
+          "super_mhz_mean": 4239.994187471336,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 435
+          }
+        }
+      },
+      "static-6+12": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 4363.217898372,
+          "mean": 4359.362120833666,
+          "min": 4346.027132901,
+          "max": 4368.841331228,
+          "ci95": [
+            4346.027132901,
+            4368.841331228
+          ]
+        },
+        "sme_gflops_median": 3044.751373617,
+        "neon_gflops_median": 1318.466524756,
+        "first_5s_gflops_median": 4391.7532158,
+        "last_5s_gflops_median": 4323.0940768,
+        "steady_gflops_median": 4357.531989,
+        "drift_pct": {
+          "median": -1.5633651443115844,
+          "min": -3.2009793716432626,
+          "max": -1.3966857959844963
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 74.14057972309153,
+          "soc_w_median": 74.09513818778485,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 58.886696281124,
+          "gflops_per_soc_w_mean": 58.80216611623829,
+          "super_mhz_mean": 4347.304851432203,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 441
+          }
+        }
+      }
+    },
+    "FP64": {
+      "self-elect": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 1574.488797093,
+          "mean": 1568.621287545,
+          "min": 1549.121644627,
+          "max": 1582.253420915,
+          "ci95": [
+            1549.121644627,
+            1582.253420915
+          ]
+        },
+        "sme_gflops_median": 752.637362127,
+        "neon_gflops_median": 821.851434966,
+        "first_5s_gflops_median": 1589.126832,
+        "last_5s_gflops_median": 1571.6906152,
+        "steady_gflops_median": 1572.341367,
+        "drift_pct": {
+          "median": -1.0972199606028685,
+          "min": -2.291264890070678,
+          "max": -0.9741545695261736
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 79.58070875031302,
+          "soc_w_median": 80.21842511512251,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 19.62752067038751,
+          "gflops_per_soc_w_mean": 19.72098355694653,
+          "super_mhz_mean": 4219.5080459770115,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 435
+          }
+        }
+      },
+      "static-3+15": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 1400.108689531,
+          "mean": 1401.2663574556666,
+          "min": 1391.14750657,
+          "max": 1412.542876266,
+          "ci95": [
+            1391.14750657,
+            1412.542876266
+          ]
+        },
+        "sme_gflops_median": 577.226516001,
+        "neon_gflops_median": 822.88217353,
+        "first_5s_gflops_median": 1416.8375,
+        "last_5s_gflops_median": 1385.829816,
+        "steady_gflops_median": 1399.691727,
+        "drift_pct": {
+          "median": -2.1885137851023955,
+          "min": -3.0985710935555923,
+          "max": -1.1339921316603472
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 75.47740528755473,
+          "soc_w_median": 74.90331511193656,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 18.69221258683488,
+          "gflops_per_soc_w_mean": 18.570585331742105,
+          "super_mhz_mean": 4249.6825931146695,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 437
+          }
+        }
+      },
+      "static-4+14": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 1442.201860429,
+          "mean": 1441.1174640606666,
+          "min": 1438.053277185,
+          "max": 1443.097254568,
+          "ci95": [
+            1438.053277185,
+            1443.097254568
+          ]
+        },
+        "sme_gflops_median": 669.907549449,
+        "neon_gflops_median": 772.29431098,
+        "first_5s_gflops_median": 1446.4911299999999,
+        "last_5s_gflops_median": 1435.5857608000001,
+        "steady_gflops_median": 1440.01346,
+        "drift_pct": {
+          "median": -0.41411463062340953,
+          "min": -1.467655115249779,
+          "max": 0.021566454953138275
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 76.43035899473578,
+          "soc_w_median": 76.53933138865506,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 18.84262423335943,
+          "gflops_per_soc_w_mean": 18.855494410664775,
+          "super_mhz_mean": 4382.168125317098,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 436
+          }
+        }
+      },
+      "static-6+12": {
+        "runs": 3,
+        "overall_gflops": {
+          "median": 1415.554205801,
+          "mean": 1417.603812285667,
+          "min": 1411.712301825,
+          "max": 1425.544929231,
+          "ci95": [
+            1411.712301825,
+            1425.544929231
+          ]
+        },
+        "sme_gflops_median": 757.99321448,
+        "neon_gflops_median": 657.560991321,
+        "first_5s_gflops_median": 1430.3057928,
+        "last_5s_gflops_median": 1415.6952616,
+        "steady_gflops_median": 1414.492312,
+        "drift_pct": {
+          "median": -0.988044811651888,
+          "min": -1.0214970304635382,
+          "max": -0.2402609247304213
+        },
+        "power": {
+          "runs_with_power": 3,
+          "soc_w_mean": 72.58049588824058,
+          "soc_w_median": 71.91985995001039,
+          "smc_w_mean": null,
+          "gflops_per_soc_w_median": 19.634703200236043,
+          "gflops_per_soc_w_mean": 19.533775604057084,
+          "super_mhz_mean": 4308.620450410259,
+          "performance_mhz_mean": 4380.0,
+          "thermal_states": {
+            "Nominal": 435
+          }
+        }
+      }
+    }
+  }
+}

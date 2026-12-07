@@ -1,0 +1,7 @@
+NEON bounded chunk test passed
+ADD-chain contract tests passed
+SME FP32 ABI, zero-iteration, warmup-clamp, and lazy ZA save tests passed (all kernels)
+SME FP64 ABI, zero-iteration, warmup-clamp, and lazy ZA save tests passed (all kernels)
+CLI, clean-build JSON, accounting, readiness, and failure-path tests passed
+Controls binary CLI, placement-trace, clock, operand, and sustained tests passed
+cmp 14 frozen files against af290d980e0c070410279c39a3419918705326df: all identical

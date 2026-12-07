@@ -1,0 +1,137 @@
+{
+  "source_sha": "5797be4e472ee2ff3b066429336b94f5cd32b8e3",
+  "source_archive_sha256": "5fa96a070a31ac4e188b0c554a7ebc3cc16770b3c61604c2aea5c7a3d430ddd8",
+  "binary_sha256": "dea92c35e83d8f08e94bca0c50bed44d397e8ca028d0dadd372b210f02b238df",
+  "cpu_brand": "Apple M5 Pro",
+  "cpu_map": [
+    {
+      "cpu": 0,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 1,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 2,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 3,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 4,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 5,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 6,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 7,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 8,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 9,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 10,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 11,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 12,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 13,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 14,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 15,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 16,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 17,
+      "cluster": 2,
+      "type": "P"
+    }
+  ],
+  "os": "27.3",
+  "os_build": "26C5047e",
+  "architecture": "arm64",
+  "clang": [
+    "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "Target: arm64-apple-darwin27.3.0"
+  ],
+  "sdk": "27.2",
+  "features": {
+    "FEAT_SME": 1,
+    "FEAT_SME2": 1,
+    "FEAT_SME_F64F64": 1
+  },
+  "initial_power": {
+    "ac": true,
+    "mode": {
+      "powermode": "2"
+    },
+    "thermal": [
+      "Note: No thermal warning level has been recorded",
+      "Note: No performance warning level has been recorded",
+      "Note: No CPU power status has been recorded"
+    ],
+    "cpu_limited": false
+  },
+  "order_seed": 20261129,
+  "batch_size": 12,
+  "hybrid_cases": [
+    "hybrid-sme-1",
+    "hybrid-sme-2",
+    "hybrid-sme-3",
+    "hybrid-sme-4",
+    "hybrid-sme-5",
+    "hybrid-sme-6",
+    "hybrid-sme-7"
+  ],
+  "self_election": false,
+  "sme_scaling": true,
+  "start_jst": "2026-12-02T01:56:49+09:00"
+}

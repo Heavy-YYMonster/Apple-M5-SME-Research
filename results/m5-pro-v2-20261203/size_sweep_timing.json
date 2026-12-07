@@ -1,0 +1,5059 @@
+{
+  "protocol": {
+    "rounds": 3,
+    "randomize": true,
+    "seed": 58001,
+    "modes": [
+      "accelerate",
+      "static_qos",
+      "timing",
+      "d2"
+    ],
+    "duration_s": 2.5,
+    "cooldown_s": 15.0,
+    "quiet_wait_s": 120.0,
+    "mactop": true
+  },
+  "shapes": {
+    "512x512x512": {
+      "shape": [
+        512,
+        512,
+        512
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 764.0463376732665,
+              "mean": 764.86122599689,
+              "min": 761.5190241135231,
+              "max": 769.0183162038803,
+              "q1": 761.5190241135231,
+              "q3": 769.0183162038803,
+              "ci95": [
+                761.5190241135231,
+                769.0183162038803
+              ]
+            },
+            "fraction_err_elem_max": 4.041720370787855e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 71.20768661988603,
+                "mean": 71.487609980422,
+                "min": 70.60789865068158,
+                "max": 72.64724467069837,
+                "q1": 70.60789865068158,
+                "q3": 72.64724467069837
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 10.729829516184461,
+                "mean": 10.700220490688013,
+                "min": 10.585650146674553,
+                "max": 10.785181809205026,
+                "q1": 10.585650146674553,
+                "q3": 10.785181809205026,
+                "ci95": [
+                  10.585650146674553,
+                  10.785181809205026
+                ]
+              },
+              "super_mhz_mean": 4133.777777777777,
+              "performance_mhz_mean": 4379.833333333333
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 754.5620688686129,
+              "mean": 757.4514790999874,
+              "min": 750.605958755854,
+              "max": 767.1864096754956,
+              "q1": 750.605958755854,
+              "q3": 767.1864096754956,
+              "ci95": [
+                750.605958755854,
+                767.1864096754956
+              ]
+            },
+            "fraction_err_elem_max": 4.041720370787855e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 72.89010536863998,
+                "mean": 72.62242473468764,
+                "min": 71.07038167458823,
+                "max": 73.90678716083472,
+                "q1": 71.07038167458823,
+                "q3": 73.90678716083472
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 10.297775740063512,
+                "mean": 10.434054172500637,
+                "min": 10.209645119961005,
+                "max": 10.794741657477394,
+                "q1": 10.209645119961005,
+                "q3": 10.794741657477394,
+                "ci95": [
+                  10.209645119961005,
+                  10.794741657477394
+                ]
+              },
+              "super_mhz_mean": 4167.0,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 747.8623156709876,
+              "mean": 750.6132052666504,
+              "min": 746.0426083025887,
+              "max": 757.934691826375,
+              "q1": 746.0426083025887,
+              "q3": 757.934691826375,
+              "ci95": [
+                746.0426083025887,
+                757.934691826375
+              ]
+            },
+            "fraction_err_elem_max": 4.041720370787855e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 71.42149601998854,
+                "mean": 71.07047949604019,
+                "min": 70.35601689149931,
+                "max": 71.43392557663273,
+                "q1": 70.35601689149931,
+                "q3": 71.43392557663273
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 10.469287661766502,
+                "mean": 10.56258903483233,
+                "min": 10.44563121575885,
+                "max": 10.77284822697164,
+                "q1": 10.44563121575885,
+                "q3": 10.77284822697164,
+                "ci95": [
+                  10.44563121575885,
+                  10.77284822697164
+                ]
+              },
+              "super_mhz_mean": 4122.811111111111,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 351.2785241970207,
+              "mean": 355.73816271771767,
+              "min": 347.22721363677476,
+              "max": 368.70875031935765,
+              "q1": 347.22721363677476,
+              "q3": 368.70875031935765,
+              "ci95": [
+                347.22721363677476,
+                368.70875031935765
+              ]
+            },
+            "fraction_err_elem_max": 4.041720370787855e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 20.19195290655036,
+                "mean": 20.873767139078964,
+                "min": 19.317242985814733,
+                "max": 23.112105524871797,
+                "q1": 19.317242985814733,
+                "q3": 23.112105524871797
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 17.196316534798015,
+                "mean": 17.160747235628826,
+                "min": 15.198897556910028,
+                "max": 19.08702761517843,
+                "q1": 15.198897556910028,
+                "q3": 19.08702761517843,
+                "ci95": [
+                  15.198897556910028,
+                  19.08702761517843
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 2040.4285714285716
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": -1.241321152527985,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": -0.913562895294537,
+              "mean": -0.9656171238302725,
+              "min": -2.3942677385001194,
+              "max": 0.410979262303839,
+              "q1": -2.3942677385001194,
+              "q3": 0.410979262303839,
+              "ci95": [
+                -2.3942677385001194,
+                0.410979262303839
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": -2.1181990154633454,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": -2.032308494058999,
+              "mean": -1.8639255804040402,
+              "min": -2.1181990154633454,
+              "max": -1.4412692316897757,
+              "q1": -2.1181990154633454,
+              "q3": -1.4412692316897757,
+              "ci95": [
+                -2.1181990154633454,
+                -1.4412692316897757
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": -0.8878995478358472,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": -1.1290602744977845,
+              "mean": -0.8905037154535987,
+              "min": -2.5188264235131164,
+              "max": 0.9763755516501045,
+              "q1": -2.5188264235131164,
+              "q3": 0.9763755516501045,
+              "ci95": [
+                -2.5188264235131164,
+                0.9763755516501045
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 2.1750442598783457,
+          "timing_vs_accelerate_ratio": 2.1480449754036304,
+          "d2_vs_accelerate_ratio": 2.1289724937797105
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 368.70875031935765,
+          "calls": 3011,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 19.317242985814733,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 19.08702761517843,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 1689.2857142857142,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 747.8623156709876,
+          "calls": 4196,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 2,
+            "soc_w": 71.43392557663273,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.469287661766502,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4117.5,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 2
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 764.0463376732665,
+          "calls": 4349,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 71.20768661988603,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.729829516184461,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4119.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 767.1864096754956,
+          "calls": 4834,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 4,
+            "startup_probe_ns": 2266416,
+            "solo_probe_ns": 18291,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 290,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 71.07038167458823,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.794741657477394,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4116.333333333333,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 351.2785241970207,
+          "calls": 3011,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 23.112105524871797,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 15.198897556910028,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 2684.3333333333335,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 754.5620688686129,
+          "calls": 4343,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 4,
+            "startup_probe_ns": 2957209,
+            "solo_probe_ns": 18291,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 276,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 73.90678716083472,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.209645119961005,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4194.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 746.0426083025887,
+          "calls": 4062,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 71.42149601998854,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.44563121575885,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4119.333333333333,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 761.5190241135231,
+          "calls": 5184,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 70.60789865068158,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.785181809205026,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4117.333333333333,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 347.22721363677476,
+          "calls": 3070,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 20.19195290655036,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 17.196316534798015,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 1747.6666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 750.605958755854,
+          "calls": 4421,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 5,
+            "startup_probe_ns": 2464458,
+            "solo_probe_ns": 25354,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 6,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 72.89010536863998,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.297775740063512,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4190.666666666667,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 757.934691826375,
+          "calls": 4674,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 5,
+            "soc_w": 70.35601689149931,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.77284822697164,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4131.6,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 5
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 769.0183162038803,
+          "calls": 4854,
+          "fraction_err_elem_max": 4.041720370787855e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 72.64724467069837,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 10.585650146674553,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4165.0,
+            "performance_mhz": 4379.5,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    },
+    "1024x1024x1024": {
+      "shape": [
+        1024,
+        1024,
+        1024
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 1197.2451433151155,
+              "mean": 1197.3429234565278,
+              "min": 1192.3568913754498,
+              "max": 1202.4267356790183,
+              "q1": 1192.3568913754498,
+              "q3": 1202.4267356790183,
+              "ci95": [
+                1192.3568913754498,
+                1202.4267356790183
+              ]
+            },
+            "fraction_err_elem_max": 7.062610979619574e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 94.60604691567754,
+                "mean": 94.59166136386499,
+                "min": 94.35457098470461,
+                "max": 94.81436619121281,
+                "q1": 94.35457098470461,
+                "q3": 94.81436619121281
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.655059399979171,
+                "mean": 12.657981523811491,
+                "min": 12.636980688182424,
+                "max": 12.681904483272879,
+                "q1": 12.636980688182424,
+                "q3": 12.681904483272879,
+                "ci95": [
+                  12.636980688182424,
+                  12.681904483272879
+                ]
+              },
+              "super_mhz_mean": 4105.11111111111,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 1255.3795530871027,
+              "mean": 1256.8828046438737,
+              "min": 1253.8677651352214,
+              "max": 1261.4010957092967,
+              "q1": 1253.8677651352214,
+              "q3": 1261.4010957092967,
+              "ci95": [
+                1253.8677651352214,
+                1261.4010957092967
+              ]
+            },
+            "fraction_err_elem_max": 7.062610979619574e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 95.36195202275279,
+                "mean": 95.30108616399919,
+                "min": 94.85468232188639,
+                "max": 95.68662414735843,
+                "q1": 94.85468232188639,
+                "q3": 95.68662414735843
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.182627216179405,
+                "mean": 13.188606893432857,
+                "min": 13.164365100114317,
+                "max": 13.218828364004851,
+                "q1": 13.164365100114317,
+                "q3": 13.218828364004851,
+                "ci95": [
+                  13.164365100114317,
+                  13.218828364004851
+                ]
+              },
+              "super_mhz_mean": 4104.3650793650795,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 1242.382156768718,
+              "mean": 1242.7969137440302,
+              "min": 1242.2470456276947,
+              "max": 1243.7615388356778,
+              "q1": 1242.2470456276947,
+              "q3": 1243.7615388356778,
+              "ci95": [
+                1242.2470456276947,
+                1243.7615388356778
+              ]
+            },
+            "fraction_err_elem_max": 7.062610979619574e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 93.96937415333673,
+                "mean": 93.85266168379148,
+                "min": 93.58567917526386,
+                "max": 94.00293172277384,
+                "q1": 93.58567917526386,
+                "q3": 94.00293172277384
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.23581805287051,
+                "mean": 13.242048257082564,
+                "min": 13.214981946427303,
+                "max": 13.27534477194988,
+                "q1": 13.214981946427303,
+                "q3": 13.27534477194988,
+                "ci95": [
+                  13.214981946427303,
+                  13.27534477194988
+                ]
+              },
+              "super_mhz_mean": 4103.214285714285,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 549.1202752602799,
+              "mean": 574.1228109716288,
+              "min": 548.2529166767245,
+              "max": 624.9952409778822,
+              "q1": 548.2529166767245,
+              "q3": 624.9952409778822,
+              "ci95": [
+                548.2529166767245,
+                624.9952409778822
+              ]
+            },
+            "fraction_err_elem_max": 7.062610979619574e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 32.36083632959571,
+                "mean": 32.49118190241555,
+                "min": 30.33798754255548,
+                "max": 34.774721835095455,
+                "q1": 30.33798754255548,
+                "q3": 34.774721835095455
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 16.941864885467062,
+                "mean": 17.77791036481298,
+                "min": 15.79078843144318,
+                "max": 20.601077777528698,
+                "q1": 15.79078843144318,
+                "q3": 20.601077777528698,
+                "ci95": [
+                  15.79078843144318,
+                  20.601077777528698
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 4295.722222222223
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": 4.855681402976156,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 4.729409188774868,
+              "mean": 4.974601164244682,
+              "min": 4.403829009854945,
+              "max": 5.7905652941042325,
+              "q1": 4.403829009854945,
+              "q3": 5.7905652941042325,
+              "ci95": [
+                4.403829009854945,
+                5.7905652941042325
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": 3.7700727963381238,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 3.8852857980079705,
+              "mean": 3.7974490851387337,
+              "min": 3.3228985936624755,
+              "max": 4.1841628637457555,
+              "q1": 3.3228985936624755,
+              "q3": 4.1841628637457555,
+              "ci95": [
+                3.3228985936624755,
+                4.1841628637457555
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": -1.0353359895358227,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": -1.0353359895358227,
+              "mean": -1.119938112180863,
+              "min": -1.5184741908624648,
+              "max": -0.8060041561443013,
+              "q1": -1.5184741908624648,
+              "q3": -0.8060041561443013,
+              "ci95": [
+                -1.5184741908624648,
+                -0.8060041561443013
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 2.1802967350779903,
+          "timing_vs_accelerate_ratio": 2.2861649981728687,
+          "d2_vs_accelerate_ratio": 2.2624955091666137
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 624.9952409778822,
+          "calls": 675,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 30.33798754255548,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 20.601077777528698,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4335.5,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 1242.382156768718,
+          "calls": 1380,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 93.58567917526386,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.27534477194988,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4104.833333333333,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 1202.4267356790183,
+          "calls": 1329,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 94.81436619121281,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.681904483272879,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.333333333333,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 1255.3795530871027,
+          "calls": 1347,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 2,
+            "startup_probe_ns": 2211250,
+            "solo_probe_ns": 24479,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 1216,
+            "overlap_retries": 2,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 95.36195202275279,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.164365100114317,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4104.666666666667,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 549.1202752602799,
+          "calls": 664,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 34.774721835095455,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 15.79078843144318,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4243.666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1253.8677651352214,
+          "calls": 1330,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 3,
+            "startup_probe_ns": 2200708,
+            "solo_probe_ns": 25396,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 1129,
+            "overlap_retries": 3,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 94.85468232188639,
+            "smc_confirmed_samples": 2,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.218828364004851,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.428571428572,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1243.7615388356778,
+          "calls": 1374,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 93.96937415333673,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.23581805287051,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.666666666667,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1197.2451433151155,
+          "calls": 1298,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 94.60604691567754,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.655059399979171,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4104.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 548.2529166767245,
+          "calls": 669,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 32.36083632959571,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 16.941864885467062,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4308.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1261.4010957092967,
+          "calls": 1387,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 3,
+            "startup_probe_ns": 2217083,
+            "solo_probe_ns": 25438,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 1057,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 95.68662414735843,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.182627216179405,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4103.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1242.2470456276947,
+          "calls": 1387,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 94.00293172277384,
+            "smc_confirmed_samples": 2,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.214981946427303,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4099.142857142857,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1192.3568913754498,
+          "calls": 1259,
+          "fraction_err_elem_max": 7.062610979619574e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 94.35457098470461,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.636980688182424,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4106.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    },
+    "2048x2048x2048": {
+      "shape": [
+        2048,
+        2048,
+        2048
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 1307.3943594864108,
+              "mean": 1307.3770074507704,
+              "min": 1303.1835837063159,
+              "max": 1311.553079159585,
+              "q1": 1303.1835837063159,
+              "q3": 1311.553079159585,
+              "ci95": [
+                1303.1835837063159,
+                1311.553079159585
+              ]
+            },
+            "fraction_err_elem_max": 3.887719354343615e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 103.95490758268397,
+                "mean": 103.49490098311271,
+                "min": 102.36707061148434,
+                "max": 104.16272475516986,
+                "q1": 102.36707061148434,
+                "q3": 104.16272475516986
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.591386047574463,
+                "mean": 12.633020970865616,
+                "min": 12.536046772681566,
+                "max": 12.77163009234082,
+                "q1": 12.536046772681566,
+                "q3": 12.77163009234082,
+                "ci95": [
+                  12.536046772681566,
+                  12.77163009234082
+                ]
+              },
+              "super_mhz_mean": 4010.222222222222,
+              "performance_mhz_mean": 4379.166666666667
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 1391.401702430993,
+              "mean": 1390.9924070134136,
+              "min": 1388.6837004272604,
+              "max": 1392.8918181819868,
+              "q1": 1388.6837004272604,
+              "q3": 1392.8918181819868,
+              "ci95": [
+                1388.6837004272604,
+                1392.8918181819868
+              ]
+            },
+            "fraction_err_elem_max": 3.887719354343615e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 104.44909457231552,
+                "mean": 104.74597180251305,
+                "min": 104.266802703967,
+                "max": 105.52201813125663,
+                "q1": 104.266802703967,
+                "q3": 105.52201813125663
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.295315829337351,
+                "mean": 13.280041691292547,
+                "min": 13.185889798849919,
+                "max": 13.358919445690377,
+                "q1": 13.185889798849919,
+                "q3": 13.358919445690377,
+                "ci95": [
+                  13.185889798849919,
+                  13.358919445690377
+                ]
+              },
+              "super_mhz_mean": 4037.2222222222226,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 1393.6238856298346,
+              "mean": 1393.141657180536,
+              "min": 1390.5289031079544,
+              "max": 1395.272182803819,
+              "q1": 1390.5289031079544,
+              "q3": 1395.272182803819,
+              "ci95": [
+                1390.5289031079544,
+                1395.272182803819
+              ]
+            },
+            "fraction_err_elem_max": 3.887719354343615e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 104.03170138444226,
+                "mean": 104.05060160511681,
+                "min": 103.94682242479227,
+                "max": 104.17328100611591,
+                "q1": 103.94682242479227,
+                "q3": 104.17328100611591
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.393762482357678,
+                "mean": 13.389073023871566,
+                "min": 13.377310346490212,
+                "max": 13.396146242766807,
+                "q1": 13.377310346490212,
+                "q3": 13.396146242766807,
+                "ci95": [
+                  13.377310346490212,
+                  13.396146242766807
+                ]
+              },
+              "super_mhz_mean": 4022.777777777778,
+              "performance_mhz_mean": 4376.222222222223
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 658.8625699624954,
+              "mean": 657.9030006675804,
+              "min": 654.6540861872004,
+              "max": 660.1923458530453,
+              "q1": 654.6540861872004,
+              "q3": 660.1923458530453,
+              "ci95": [
+                654.6540861872004,
+                660.1923458530453
+              ]
+            },
+            "fraction_err_elem_max": 6.558156329098954e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 29.205998972267157,
+                "mean": 29.461965143312977,
+                "min": 29.0324875767355,
+                "max": 30.14740888093627,
+                "q1": 29.0324875767355,
+                "q3": 30.14740888093627
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 22.549018042525297,
+                "mean": 22.33565964495682,
+                "min": 21.8988088979852,
+                "max": 22.559151994359954,
+                "q1": 21.8988088979852,
+                "q3": 22.559151994359954,
+                "ci95": [
+                  21.8988088979852,
+                  22.559151994359954
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 4347.996031746032
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": 6.4255549471379965,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 6.4255549471379965,
+              "mean": 6.396730735916268,
+              "min": 5.880861590222418,
+              "max": 6.883775670388391,
+              "q1": 5.880861590222418,
+              "q3": 6.883775670388391,
+              "ci95": [
+                5.880861590222418,
+                6.883775670388391
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": 6.595525330038724,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 6.595525330038724,
+              "mean": 6.560395318972745,
+              "min": 6.383203621303647,
+              "max": 6.702457005575862,
+              "q1": 6.383203621303647,
+              "q3": 6.702457005575862,
+              "ci95": [
+                6.383203621303647,
+                6.702457005575862
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": 0.15970824205253253,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 0.15970824205253253,
+              "mean": 0.15483603447848546,
+              "min": -0.16964096157276873,
+              "max": 0.47444082295569256,
+              "q1": -0.16964096157276873,
+              "q3": 0.47444082295569256,
+              "ci95": [
+                -0.16964096157276873,
+                0.47444082295569256
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 1.9843202802685118,
+          "timing_vs_accelerate_ratio": 2.111823870204368,
+          "d2_vs_accelerate_ratio": 2.115196626982717
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 658.8625699624954,
+          "calls": 93,
+          "fraction_err_elem_max": 6.558156329098954e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 4,
+            "soc_w": 29.205998972267157,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 22.559151994359954,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4345.75,
+            "thermal_states": {
+              "Nominal": 4
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 1395.272182803819,
+          "calls": 197,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.17328100611591,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.393762482357678,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4033.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 1311.553079159585,
+          "calls": 188,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.16272475516986,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.591386047574463,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4022.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 1388.6837004272604,
+          "calls": 192,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 7,
+            "startup_probe_ns": 1479583,
+            "solo_probe_ns": 25312,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 185,
+            "overlap_retries": 5,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.44909457231552,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.295315829337351,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4029.3333333333335,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 654.6540861872004,
+          "calls": 91,
+          "fraction_err_elem_max": 6.558156329098954e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 29.0324875767355,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 22.549018042525297,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4346.571428571428,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1392.8918181819868,
+          "calls": 194,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 6,
+            "startup_probe_ns": 2834625,
+            "solo_probe_ns": 24479,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 225,
+            "overlap_retries": 1,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.266802703967,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.358919445690377,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4042.3333333333335,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1390.5289031079544,
+          "calls": 197,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 103.94682242479227,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.377310346490212,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4017.8333333333335,
+            "performance_mhz": 4374.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1303.1835837063159,
+          "calls": 187,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 103.95490758268397,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.536046772681566,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4016.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 660.1923458530453,
+          "calls": 92,
+          "fraction_err_elem_max": 6.558156329098954e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 30.14740888093627,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 21.8988088979852,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4351.666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1391.401702430993,
+          "calls": 193,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 3,
+            "startup_probe_ns": 2213042,
+            "solo_probe_ns": 24458,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 235,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 2,
+            "soc_w": 105.52201813125663,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.185889798849919,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4040.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 2
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1393.6238856298346,
+          "calls": 196,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 104.03170138444226,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.396146242766807,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4016.8333333333335,
+            "performance_mhz": 4374.666666666667,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1307.3943594864108,
+          "calls": 187,
+          "fraction_err_elem_max": 3.887719354343615e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 102.36707061148434,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.77163009234082,
+            "gflops_per_smc_w": null,
+            "super_mhz": 3991.3333333333335,
+            "performance_mhz": 4377.5,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    },
+    "4000x4000x4000": {
+      "shape": [
+        4000,
+        4000,
+        4000
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 1358.0511660206096,
+              "mean": 1354.3865436033245,
+              "min": 1343.2179905748485,
+              "max": 1361.890474214515,
+              "q1": 1343.2179905748485,
+              "q3": 1361.890474214515,
+              "ci95": [
+                1343.2179905748485,
+                1361.890474214515
+              ]
+            },
+            "fraction_err_elem_max": 1.142101846927186e-16,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 106.70509678845598,
+                "mean": 106.64619537628882,
+                "min": 105.44156966255076,
+                "max": 107.79191967785972,
+                "q1": 105.44156966255076,
+                "q3": 107.79191967785972
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.727144315448783,
+                "mean": 12.70018771790601,
+                "min": 12.634439374348066,
+                "max": 12.73897946392118,
+                "q1": 12.634439374348066,
+                "q3": 12.73897946392118,
+                "ci95": [
+                  12.634439374348066,
+                  12.73897946392118
+                ]
+              },
+              "super_mhz_mean": 4013.111111111111,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 1424.7964256710923,
+              "mean": 1408.1378736669003,
+              "min": 1371.1928976492902,
+              "max": 1428.4242976803184,
+              "q1": 1371.1928976492902,
+              "q3": 1428.4242976803184,
+              "ci95": [
+                1371.1928976492902,
+                1428.4242976803184
+              ]
+            },
+            "fraction_err_elem_max": 1.142101846927186e-16,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 107.56206374482075,
+                "mean": 107.26119790009238,
+                "min": 106.51724120508906,
+                "max": 107.70428875036737,
+                "q1": 106.51724120508906,
+                "q3": 107.70428875036737
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.246272673340167,
+                "mean": 13.127234594290016,
+                "min": 12.872966687235031,
+                "max": 13.262464422294848,
+                "q1": 12.872966687235031,
+                "q3": 13.262464422294848,
+                "ci95": [
+                  12.872966687235031,
+                  13.262464422294848
+                ]
+              },
+              "super_mhz_mean": 4041.411111111111,
+              "performance_mhz_mean": 4380.0
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 1438.8883463393029,
+              "mean": 1441.343574964585,
+              "min": 1438.063562926285,
+              "max": 1447.078815628167,
+              "q1": 1438.063562926285,
+              "q3": 1447.078815628167,
+              "ci95": [
+                1438.063562926285,
+                1447.078815628167
+              ]
+            },
+            "fraction_err_elem_max": 1.142101846927186e-16,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 107.65014781183544,
+                "mean": 107.4992306891913,
+                "min": 106.94468722843119,
+                "max": 107.90285702730728,
+                "q1": 106.94468722843119,
+                "q3": 107.90285702730728
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.410940687714605,
+                "mean": 13.408042537082467,
+                "min": 13.358677086444086,
+                "max": 13.454509837088711,
+                "q1": 13.358677086444086,
+                "q3": 13.454509837088711,
+                "ci95": [
+                  13.358677086444086,
+                  13.454509837088711
+                ]
+              },
+              "super_mhz_mean": 4029.8333333333335,
+              "performance_mhz_mean": 4377.666666666667
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 635.0677731303634,
+              "mean": 630.9763883883985,
+              "min": 600.2032714984301,
+              "max": 657.6581205364021,
+              "q1": 600.2032714984301,
+              "q3": 657.6581205364021,
+              "ci95": [
+                600.2032714984301,
+                657.6581205364021
+              ]
+            },
+            "fraction_err_elem_max": 2.2498627136039527e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 29.175030416146114,
+                "mean": 29.120605052917384,
+                "min": 28.72509323918939,
+                "max": 29.461691503416645,
+                "q1": 28.72509323918939,
+                "q3": 29.461691503416645
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 21.55571322361838,
+                "mean": 21.66408823978153,
+                "min": 20.89473710322298,
+                "max": 22.541814392503234,
+                "q1": 20.89473710322298,
+                "q3": 22.541814392503234,
+                "ci95": [
+                  20.89473710322298,
+                  22.541814392503234
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 4373.68253968254
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": 4.914782397047754,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 4.885401926625375,
+              "mean": 3.9754834091226736,
+              "min": 0.9676904639159383,
+              "max": 6.073357836826706,
+              "q1": 0.9676904639159383,
+              "q3": 6.073357836826706,
+              "ci95": [
+                0.9676904639159383,
+                6.073357836826706
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": 5.952439962594644,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 6.255153628472595,
+              "mean": 6.423111664471516,
+              "min": 5.891707095258376,
+              "max": 7.122474269683577,
+              "q1": 5.891707095258376,
+              "q3": 7.122474269683577,
+              "ci95": [
+                5.891707095258376,
+                7.122474269683577
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": 0.9890480081442639,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 1.3059507583385686,
+              "mean": 2.3906076121197066,
+              "min": 0.9890480081442639,
+              "max": 4.876824069876288,
+              "q1": 0.9890480081442639,
+              "q3": 4.876824069876288,
+              "ci95": [
+                0.9890480081442639,
+                4.876824069876288
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 2.138435019819272,
+          "timing_vs_accelerate_ratio": 2.2435344477456542,
+          "d2_vs_accelerate_ratio": 2.2657240805131127
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 600.2032714984301,
+          "calls": 12,
+          "fraction_err_elem_max": 2.2498627136039527e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 28.72509323918939,
+            "smc_confirmed_samples": 2,
+            "smc_w": null,
+            "gflops_per_soc_w": 20.89473710322298,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4373.285714285715,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 1438.8883463393029,
+          "calls": 28,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 106.94468722843119,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.454509837088711,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4016.5,
+            "performance_mhz": 4374.5,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 1343.2179905748485,
+          "calls": 27,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 105.44156966255076,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.73897946392118,
+            "gflops_per_smc_w": null,
+            "super_mhz": 3995.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 1424.7964256710923,
+          "calls": 28,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 2,
+            "startup_probe_ns": 2232666,
+            "solo_probe_ns": 25354,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 58,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 2,
+            "soc_w": 107.56206374482075,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.246272673340167,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4024.5,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 2
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 657.6581205364021,
+          "calls": 13,
+          "fraction_err_elem_max": 2.2498627136039527e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 29.175030416146114,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 22.541814392503234,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4370.428571428572,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1371.1928976492902,
+          "calls": 27,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 3,
+            "startup_probe_ns": 2142625,
+            "solo_probe_ns": 24375,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 38,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 106.51724120508906,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.872966687235031,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4040.3333333333335,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1438.063562926285,
+          "calls": 28,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 107.65014781183544,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.358677086444086,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4037.3333333333335,
+            "performance_mhz": 4378.5,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1358.0511660206096,
+          "calls": 27,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 106.70509678845598,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.727144315448783,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4012.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 635.0677731303634,
+          "calls": 12,
+          "fraction_err_elem_max": 2.2498627136039527e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 29.461691503416645,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 21.55571322361838,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4377.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1428.4242976803184,
+          "calls": 28,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 2,
+            "startup_probe_ns": 2297084,
+            "solo_probe_ns": 20812,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 272,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 5,
+            "soc_w": 107.70428875036737,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.262464422294848,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4059.4,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 5
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1447.078815628167,
+          "calls": 28,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 107.90285702730728,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.410940687714605,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4035.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1361.890474214515,
+          "calls": 27,
+          "fraction_err_elem_max": 1.142101846927186e-16,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 107.79191967785972,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.634439374348066,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4031.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    },
+    "4095x4095x4095": {
+      "shape": [
+        4095,
+        4095,
+        4095
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 1228.0267428234988,
+              "mean": 1233.880126606812,
+              "min": 1225.398870040604,
+              "max": 1248.2147669563328,
+              "q1": 1225.398870040604,
+              "q3": 1248.2147669563328,
+              "ci95": [
+                1225.398870040604,
+                1248.2147669563328
+              ]
+            },
+            "fraction_err_elem_max": 6.07765762720959e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 103.41334733086187,
+                "mean": 103.73323249017733,
+                "min": 103.03876259917068,
+                "max": 104.74758754049942,
+                "q1": 103.03876259917068,
+                "q3": 104.74758754049942
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 11.874934662878049,
+                "mean": 11.895851227585743,
+                "min": 11.698587994370923,
+                "max": 12.11403102550825,
+                "q1": 11.698587994370923,
+                "q3": 12.11403102550825,
+                "ci95": [
+                  11.698587994370923,
+                  12.11403102550825
+                ]
+              },
+              "super_mhz_mean": 4078.777777777778,
+              "performance_mhz_mean": 4377.555555555556
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 1259.0445871258992,
+              "mean": 1267.8010492433511,
+              "min": 1256.2168450245451,
+              "max": 1288.1417155796087,
+              "q1": 1256.2168450245451,
+              "q3": 1288.1417155796087,
+              "ci95": [
+                1256.2168450245451,
+                1288.1417155796087
+              ]
+            },
+            "fraction_err_elem_max": 6.07765762720959e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 104.52131440059419,
+                "mean": 104.56932989664256,
+                "min": 103.67020077795895,
+                "max": 105.5164745113745,
+                "q1": 103.67020077795895,
+                "q3": 105.5164745113745
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.018762414428686,
+                "mean": 12.125450591229708,
+                "min": 11.932208623878694,
+                "max": 12.425380735381744,
+                "q1": 11.932208623878694,
+                "q3": 12.425380735381744,
+                "ci95": [
+                  11.932208623878694,
+                  12.425380735381744
+                ]
+              },
+              "super_mhz_mean": 4084.5,
+              "performance_mhz_mean": 4377.166666666667
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 1216.5680329309378,
+              "mean": 1218.6458127531766,
+              "min": 1216.1075137771413,
+              "max": 1223.261891551451,
+              "q1": 1216.1075137771413,
+              "q3": 1223.261891551451,
+              "ci95": [
+                1216.1075137771413,
+                1223.261891551451
+              ]
+            },
+            "fraction_err_elem_max": 6.07765762720959e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 101.87419572846999,
+                "mean": 102.58545216971253,
+                "min": 101.2773692435449,
+                "max": 104.60479153712267,
+                "q1": 101.2773692435449,
+                "q3": 104.60479153712267
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 11.941866379721052,
+                "mean": 11.881978226635914,
+                "min": 11.625734308218215,
+                "max": 12.078333991968476,
+                "q1": 11.625734308218215,
+                "q3": 12.078333991968476,
+                "ci95": [
+                  11.625734308218215,
+                  12.078333991968476
+                ]
+              },
+              "super_mhz_mean": 4101.222222222222,
+              "performance_mhz_mean": 4376.444444444444
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 631.9869783959751,
+              "mean": 635.1540976251111,
+              "min": 610.5152914086062,
+              "max": 662.9600230707518,
+              "q1": 610.5152914086062,
+              "q3": 662.9600230707518,
+              "ci95": [
+                610.5152914086062,
+                662.9600230707518
+              ]
+            },
+            "fraction_err_elem_max": 2.869356594143121e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 29.035838309711277,
+                "mean": 29.17096340418573,
+                "min": 29.025706189225552,
+                "max": 29.451345713620366,
+                "q1": 29.025706189225552,
+                "q3": 29.451345713620366
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 21.45867915650795,
+                "mean": 21.774919986975437,
+                "min": 21.033606811441913,
+                "max": 22.832473992976443,
+                "q1": 21.033606811441913,
+                "q3": 22.832473992976443,
+                "ci95": [
+                  21.033606811441913,
+                  22.832473992976443
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 4374.722222222223
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": 2.5258280801836315,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 2.745695128981177,
+              "mean": 2.7606754799778215,
+              "min": 0.6410818298300308,
+              "max": 4.8952494811222556,
+              "q1": 0.6410818298300308,
+              "q3": 4.8952494811222556,
+              "ci95": [
+                0.6410818298300308,
+                4.8952494811222556
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": -0.9330993774789461,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": -0.9330993774789461,
+              "mean": -1.2265812435355798,
+              "min": -2.57225391248033,
+              "max": -0.1743904406474639,
+              "q1": -2.57225391248033,
+              "q3": -0.1743904406474639,
+              "ci95": [
+                -2.57225391248033,
+                -0.1743904406474639
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": -3.3737132607769937,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": -3.192866853064697,
+              "mean": -3.86375664649753,
+              "min": -5.556351586398692,
+              "max": -2.8420515000292026,
+              "q1": -5.556351586398692,
+              "q3": -2.8420515000292026,
+              "ci95": [
+                -5.556351586398692,
+                -2.8420515000292026
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 1.9431203249476945,
+          "timing_vs_accelerate_ratio": 1.9922002037469788,
+          "d2_vs_accelerate_ratio": 1.9249890812919408
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 610.5152914086062,
+          "calls": 11,
+          "fraction_err_elem_max": 2.869356594143121e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 4,
+            "soc_w": 29.025706189225552,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 21.033606811441913,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4374.5,
+            "thermal_states": {
+              "Nominal": 4
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 1223.261891551451,
+          "calls": 23,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 101.2773692435449,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.078333991968476,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4110.0,
+            "performance_mhz": 4378.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 1225.398870040604,
+          "calls": 23,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.74758754049942,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.698587994370923,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4072.0,
+            "performance_mhz": 4378.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 1259.0445871258992,
+          "calls": 23,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 5,
+            "startup_probe_ns": 2758792,
+            "solo_probe_ns": 25312,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 33,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 105.5164745113745,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.932208623878694,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4071.1666666666665,
+            "performance_mhz": 4375.166666666667,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 631.9869783959751,
+          "calls": 12,
+          "fraction_err_elem_max": 2.869356594143121e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 29.451345713620366,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 21.45867915650795,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4375.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1256.2168450245451,
+          "calls": 23,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 2,
+            "startup_probe_ns": 2458167,
+            "solo_probe_ns": 23562,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 42,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.52131440059419,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.018762414428686,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4090.3333333333335,
+            "performance_mhz": 4378.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1216.1075137771413,
+          "calls": 22,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 104.60479153712267,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.625734308218215,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4095.6666666666665,
+            "performance_mhz": 4377.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1248.2147669563328,
+          "calls": 23,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 103.03876259917068,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.11403102550825,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4078.5,
+            "performance_mhz": 4377.833333333333,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 662.9600230707518,
+          "calls": 12,
+          "fraction_err_elem_max": 2.869356594143121e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 29.035838309711277,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 22.832473992976443,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4374.666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1288.1417155796087,
+          "calls": 24,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 5,
+            "startup_probe_ns": 1777083,
+            "solo_probe_ns": 20499,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 82,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 103.67020077795895,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.425380735381744,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4092.0,
+            "performance_mhz": 4378.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1216.5680329309378,
+          "calls": 22,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 101.87419572846999,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.941866379721052,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4098.0,
+            "performance_mhz": 4374.0,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1228.0267428234988,
+          "calls": 23,
+          "fraction_err_elem_max": 6.07765762720959e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 103.41334733086187,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.874934662878049,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4085.8333333333335,
+            "performance_mhz": 4376.5,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    },
+    "4096x4096x4096": {
+      "shape": [
+        4096,
+        4096,
+        4096
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 1347.1776640633777,
+              "mean": 1348.60114005396,
+              "min": 1345.85241654273,
+              "max": 1352.7733395557723,
+              "q1": 1345.85241654273,
+              "q3": 1352.7733395557723,
+              "ci95": [
+                1345.85241654273,
+                1352.7733395557723
+              ]
+            },
+            "fraction_err_elem_max": 6.981046097582984e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 107.01818199181638,
+                "mean": 107.03558930174167,
+                "min": 106.25157448535897,
+                "max": 107.83701142804966,
+                "q1": 106.25157448535897,
+                "q3": 107.83701142804966
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.58830638859475,
+                "mean": 12.599858590425855,
+                "min": 12.544610812572094,
+                "max": 12.666658570110723,
+                "q1": 12.544610812572094,
+                "q3": 12.666658570110723,
+                "ci95": [
+                  12.544610812572094,
+                  12.666658570110723
+                ]
+              },
+              "super_mhz_mean": 4036.3333333333335,
+              "performance_mhz_mean": 4379.777777777777
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 1426.0246983153731,
+              "mean": 1295.9236344880044,
+              "min": 1022.851623473393,
+              "max": 1438.8945816752473,
+              "q1": 1022.851623473393,
+              "q3": 1438.8945816752473,
+              "ci95": [
+                1022.851623473393,
+                1438.8945816752473
+              ]
+            },
+            "fraction_err_elem_max": 6.981046097582984e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 108.2971266034328,
+                "mean": 107.1596310354102,
+                "min": 104.46461687050193,
+                "max": 108.71714963229586,
+                "q1": 104.46461687050193,
+                "q3": 108.71714963229586
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.167705765059246,
+                "mean": 12.064762472726807,
+                "min": 9.791369117271127,
+                "max": 13.235212535850046,
+                "q1": 9.791369117271127,
+                "q3": 13.235212535850046,
+                "ci95": [
+                  9.791369117271127,
+                  13.235212535850046
+                ]
+              },
+              "super_mhz_mean": 4087.6277777777777,
+              "performance_mhz_mean": 4379.86111111111
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 1442.5948115187882,
+              "mean": 1443.9918032499163,
+              "min": 1441.3725229537724,
+              "max": 1448.0080752771883,
+              "q1": 1441.3725229537724,
+              "q3": 1448.0080752771883,
+              "ci95": [
+                1441.3725229537724,
+                1448.0080752771883
+              ]
+            },
+            "fraction_err_elem_max": 6.981046097582984e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 108.53597658495102,
+                "mean": 108.60761479139859,
+                "min": 108.26359425364313,
+                "max": 109.02327353560163,
+                "q1": 108.26359425364313,
+                "q3": 109.02327353560163
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 13.280135935623258,
+                "mean": 13.295654606842776,
+                "min": 13.231989507705507,
+                "max": 13.374838377199563,
+                "q1": 13.231989507705507,
+                "q3": 13.374838377199563,
+                "ci95": [
+                  13.231989507705507,
+                  13.374838377199563
+                ]
+              },
+              "super_mhz_mean": 4039.8888888888887,
+              "performance_mhz_mean": 4379.722222222223
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 595.9103608888637,
+              "mean": 613.8473434354647,
+              "min": 592.544967342198,
+              "max": 653.0867020753326,
+              "q1": 592.544967342198,
+              "q3": 653.0867020753326,
+              "ci95": [
+                592.544967342198,
+                653.0867020753326
+              ]
+            },
+            "fraction_err_elem_max": 4.7017650957351175e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 28.66976720121666,
+                "mean": 28.770903259781132,
+                "min": 28.49319385273292,
+                "max": 29.149748725393813,
+                "q1": 28.49319385273292,
+                "q3": 29.149748725393813
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 20.914130018867894,
+                "mean": 21.32886919164262,
+                "min": 20.667937872793473,
+                "max": 22.404539683266496,
+                "q1": 20.667937872793473,
+                "q3": 22.404539683266496,
+                "ci95": [
+                  20.667937872793473,
+                  22.404539683266496
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 4373.194444444444
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": 5.85275694181091,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 5.414902601765892,
+              "mean": -3.925579057706687,
+              "min": -23.99971862435497,
+              "max": 6.808078849469016,
+              "q1": -23.99971862435497,
+              "q3": 6.808078849469016,
+              "ci95": [
+                -23.99971862435497,
+                6.808078849469016
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": 7.082744169585757,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 7.188187485264787,
+              "mean": 7.074067329716205,
+              "min": 6.549447775714933,
+              "max": 7.484566728168896,
+              "q1": 6.549447775714933,
+              "q3": 7.484566728168896,
+              "ci95": [
+                6.549447775714933,
+                7.484566728168896
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": 1.1619793979017399,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 1.0762663968254098,
+              "mean": 14.248733579284783,
+              "min": 0.6333677058767203,
+              "max": 41.03656663515222,
+              "q1": 0.6333677058767203,
+              "q3": 41.03656663515222,
+              "ci95": [
+                0.6333677058767203,
+                41.03656663515222
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 2.2607052209226888,
+          "timing_vs_accelerate_ratio": 2.393018802674123,
+          "d2_vs_accelerate_ratio": 2.420825188149111
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 595.9103608888637,
+          "calls": 11,
+          "fraction_err_elem_max": 4.7017650957351175e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 4,
+            "soc_w": 28.49319385273292,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 20.914130018867894,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4373.25,
+            "thermal_states": {
+              "Nominal": 4
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 1448.0080752771883,
+          "calls": 27,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 108.26359425364313,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.374838377199563,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4050.1666666666665,
+            "performance_mhz": 4379.666666666667,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 1347.1776640633777,
+          "calls": 25,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 107.01818199181638,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.58830638859475,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4043.6666666666665,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 1438.8945816752473,
+          "calls": 26,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 2,
+            "startup_probe_ns": 1936167,
+            "solo_probe_ns": 23667,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 50,
+            "overlap_retries": 1,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 5,
+            "soc_w": 108.71714963229586,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.235212535850046,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4040.8,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 5
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 653.0867020753326,
+          "calls": 12,
+          "fraction_err_elem_max": 4.7017650957351175e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 29.149748725393813,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 22.404539683266496,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4373.0,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1426.0246983153731,
+          "calls": 26,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 4,
+            "startup_probe_ns": 1743959,
+            "solo_probe_ns": 18520,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 95,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 108.2971266034328,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.167705765059246,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4049.3333333333335,
+            "performance_mhz": 4379.833333333333,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1441.3725229537724,
+          "calls": 27,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 108.53597658495102,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.280135935623258,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4039.1666666666665,
+            "performance_mhz": 4379.833333333333,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1352.7733395557723,
+          "calls": 25,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 107.83701142804966,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.544610812572094,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4022.0,
+            "performance_mhz": 4380.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 592.544967342198,
+          "calls": 11,
+          "fraction_err_elem_max": 4.7017650957351175e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 28.66976720121666,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 20.667937872793473,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4373.333333333333,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1022.851623473393,
+          "calls": 20,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 4,
+            "startup_probe_ns": 1471666,
+            "solo_probe_ns": 51666,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 50,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 4,
+            "soc_w": 104.46461687050193,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 9.791369117271127,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4172.75,
+            "performance_mhz": 4379.75,
+            "thermal_states": {
+              "Nominal": 4
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1442.5948115187882,
+          "calls": 27,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 109.02327353560163,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 13.231989507705507,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4030.3333333333335,
+            "performance_mhz": 4379.666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1345.85241654273,
+          "calls": 25,
+          "fraction_err_elem_max": 6.981046097582984e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 106.25157448535897,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.666658570110723,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4043.3333333333335,
+            "performance_mhz": 4379.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    },
+    "4096x4096x8192": {
+      "shape": [
+        4096,
+        4096,
+        8192
+      ],
+      "duration_s": 2.5,
+      "cooldown_s": 15.0,
+      "summary": {
+        "modes": {
+          "static_qos": {
+            "runs": 3,
+            "gflops": {
+              "median": 1268.7235043554679,
+              "mean": 1272.4099189348601,
+              "min": 1265.7941525404597,
+              "max": 1282.7120999086526,
+              "q1": 1265.7941525404597,
+              "q3": 1282.7120999086526,
+              "ci95": [
+                1265.7941525404597,
+                1282.7120999086526
+              ]
+            },
+            "fraction_err_elem_max": 8.671478785516651e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 107.21821780110218,
+                "mean": 106.96833585782684,
+                "min": 106.24201665629101,
+                "max": 107.44477311608733,
+                "q1": 106.24201665629101,
+                "q3": 107.44477311608733
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 11.93833876425764,
+                "mean": 11.8953127052567,
+                "min": 11.805774974627935,
+                "max": 11.941824376884526,
+                "q1": 11.805774974627935,
+                "q3": 11.941824376884526,
+                "ci95": [
+                  11.805774974627935,
+                  11.941824376884526
+                ]
+              },
+              "super_mhz_mean": 4096.444444444444,
+              "performance_mhz_mean": 4378.444444444444
+            }
+          },
+          "timing": {
+            "runs": 3,
+            "gflops": {
+              "median": 1326.2486452214819,
+              "mean": 1331.739028321659,
+              "min": 1319.7922026089668,
+              "max": 1349.1762371345276,
+              "q1": 1319.7922026089668,
+              "q3": 1349.1762371345276,
+              "ci95": [
+                1319.7922026089668,
+                1349.1762371345276
+              ]
+            },
+            "fraction_err_elem_max": 8.671478785516651e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 108.97136823644196,
+                "mean": 109.09802457833865,
+                "min": 108.29390121011838,
+                "max": 110.02880428845563,
+                "q1": 108.29390121011838,
+                "q3": 110.02880428845563
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.187133235215398,
+                "mean": 12.206592185276483,
+                "min": 12.170615701032933,
+                "max": 12.262027619581112,
+                "q1": 12.170615701032933,
+                "q3": 12.262027619581112,
+                "ci95": [
+                  12.170615701032933,
+                  12.262027619581112
+                ]
+              },
+              "super_mhz_mean": 4097.511111111111,
+              "performance_mhz_mean": 4378.11111111111
+            }
+          },
+          "d2": {
+            "runs": 3,
+            "gflops": {
+              "median": 1355.200739252643,
+              "mean": 1355.8886909655491,
+              "min": 1352.4962851286973,
+              "max": 1359.9690485153073,
+              "q1": 1352.4962851286973,
+              "q3": 1359.9690485153073,
+              "ci95": [
+                1352.4962851286973,
+                1359.9690485153073
+              ]
+            },
+            "fraction_err_elem_max": 8.671478785516651e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 109.10176582771074,
+                "mean": 109.61709324797086,
+                "min": 108.94010225402634,
+                "max": 110.80941166217552,
+                "q1": 108.94010225402634,
+                "q3": 110.80941166217552
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 12.415045122455906,
+                "mean": 12.37006742893037,
+                "min": 12.230014751673272,
+                "max": 12.465142412661931,
+                "q1": 12.230014751673272,
+                "q3": 12.465142412661931,
+                "ci95": [
+                  12.230014751673272,
+                  12.465142412661931
+                ]
+              },
+              "super_mhz_mean": 4105.222222222222,
+              "performance_mhz_mean": 4378.277777777777
+            }
+          },
+          "accelerate": {
+            "runs": 3,
+            "gflops": {
+              "median": 569.3201943651328,
+              "mean": 544.5634679268587,
+              "min": 494.94699251465295,
+              "max": 569.4232169007904,
+              "q1": 494.94699251465295,
+              "q3": 569.4232169007904,
+              "ci95": [
+                494.94699251465295,
+                569.4232169007904
+              ]
+            },
+            "fraction_err_elem_max": 2.677776262720161e-17,
+            "power": {
+              "runs_with_power": 3,
+              "soc_w": {
+                "median": 26.402959948887425,
+                "mean": 26.002207564050593,
+                "min": 23.811142204461877,
+                "max": 27.792520538802478,
+                "q1": 23.811142204461877,
+                "q3": 27.792520538802478
+              },
+              "smc_w": null,
+              "gflops_per_soc_w": {
+                "median": 20.786360782890405,
+                "mean": 20.94582129634827,
+                "min": 20.48836182762881,
+                "max": 21.562741278525593,
+                "q1": 20.48836182762881,
+                "q3": 21.562741278525593,
+                "ci95": [
+                  20.48836182762881,
+                  21.562741278525593
+                ]
+              },
+              "super_mhz_mean": 4608.0,
+              "performance_mhz_mean": 4227.742063492064
+            }
+          }
+        },
+        "comparisons": {
+          "timing_vs_static_qos": {
+            "median_diff_pct": 4.5340959372576375,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 4.265942448867583,
+              "mean": 4.667092683828691,
+              "min": 3.394101085966968,
+              "max": 6.3412345166515225,
+              "q1": 3.394101085966968,
+              "q3": 6.3412345166515225,
+              "ci95": [
+                3.394101085966968,
+                6.3412345166515225
+              ]
+            }
+          },
+          "d2_vs_static_qos": {
+            "median_diff_pct": 6.816082038387626,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 7.063280118077929,
+              "mean": 6.565186538092827,
+              "min": 5.4403622780992205,
+              "max": 7.191917218101331,
+              "q1": 5.4403622780992205,
+              "q3": 7.191917218101331,
+              "ci95": [
+                5.4403622780992205,
+                7.191917218101331
+              ]
+            }
+          },
+          "d2_vs_timing": {
+            "median_diff_pct": 2.183006492445927,
+            "paired_rounds": 3,
+            "paired_diff_pct": {
+              "median": 1.979088913816166,
+              "mean": 1.8206439318812562,
+              "min": 0.7999556383903021,
+              "max": 2.6828872434373006,
+              "q1": 0.7999556383903021,
+              "q3": 2.6828872434373006,
+              "ci95": [
+                0.7999556383903021,
+                2.6828872434373006
+              ]
+            }
+          },
+          "static_qos_vs_accelerate_ratio": 2.2284884971808565,
+          "timing_vs_accelerate_ratio": 2.3295303035937875,
+          "d2_vs_accelerate_ratio": 2.380384101364735
+        },
+        "rejected_samples": []
+      },
+      "runs": [
+        {
+          "round": 1,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 569.3201943651328,
+          "calls": 6,
+          "fraction_err_elem_max": 2.677776262720161e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 4,
+            "soc_w": 26.402959948887425,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 21.562741278525593,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4346.25,
+            "thermal_states": {
+              "Nominal": 4
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 1,
+          "order_index": 2,
+          "mode": "d2",
+          "gflops": 1355.200739252643,
+          "calls": 13,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 110.80941166217552,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.230014751673272,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.333333333333,
+            "performance_mhz": 4379.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 3,
+          "mode": "static_qos",
+          "gflops": 1265.7941525404597,
+          "calls": 12,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 107.21821780110218,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.805774974627935,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4098.333333333333,
+            "performance_mhz": 4378.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 1,
+          "order_index": 4,
+          "mode": "timing",
+          "gflops": 1319.7922026089668,
+          "calls": 12,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 6,
+            "startup_probe_ns": 2815333,
+            "solo_probe_ns": 14146,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 314,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 5,
+            "soc_w": 108.29390121011838,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.187133235215398,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4089.8,
+            "performance_mhz": 4378.2,
+            "thermal_states": {
+              "Nominal": 5
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 569.4232169007904,
+          "calls": 6,
+          "fraction_err_elem_max": 2.677776262720161e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 7,
+            "soc_w": 27.792520538802478,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 20.48836182762881,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 4374.142857142857,
+            "thermal_states": {
+              "Nominal": 7
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 2,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1349.1762371345276,
+          "calls": 13,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 2,
+            "startup_probe_ns": 1976958,
+            "solo_probe_ns": 51666,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 37,
+            "overlap_retries": 2,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 5,
+            "soc_w": 110.02880428845563,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.262027619581112,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4097.4,
+            "performance_mhz": 4377.8,
+            "thermal_states": {
+              "Nominal": 5
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1359.9690485153073,
+          "calls": 13,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 109.10176582771074,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.465142412661931,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.333333333333,
+            "performance_mhz": 4378.0,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 2,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1268.7235043554679,
+          "calls": 12,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 106.24201665629101,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.941824376884526,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4087.3333333333335,
+            "performance_mhz": 4378.666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 1,
+          "mode": "accelerate",
+          "gflops": 494.94699251465295,
+          "calls": 5,
+          "fraction_err_elem_max": 2.677776262720161e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": null,
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 6,
+            "soc_w": 23.811142204461877,
+            "smc_confirmed_samples": 1,
+            "smc_w": null,
+            "gflops_per_soc_w": 20.786360782890405,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4608.0,
+            "performance_mhz": 3962.8333333333335,
+            "thermal_states": {
+              "Nominal": 6
+            }
+          },
+          "dylib_sha256": null
+        },
+        {
+          "round": 3,
+          "order_index": 2,
+          "mode": "timing",
+          "gflops": 1326.2486452214819,
+          "calls": 13,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "timing",
+            "requested_mode": "timing",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 5,
+            "startup_probe_ns": 1496042,
+            "solo_probe_ns": 27270,
+            "wakeup_checks": 1,
+            "wakeup_reprobes": 1,
+            "watchdog_swaps": 55,
+            "overlap_retries": 1,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 108.97136823644196,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.170615701032933,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.333333333333,
+            "performance_mhz": 4378.333333333333,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 3,
+          "mode": "d2",
+          "gflops": 1352.4962851286973,
+          "calls": 13,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "sticky",
+            "requested_mode": "sticky",
+            "sme_threads": 6,
+            "neon_threads": 12,
+            "detected_clusters": 3,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 6,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 2,
+            "soc_w": 108.94010225402634,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 12.415045122455906,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4105.0,
+            "performance_mhz": 4377.5,
+            "thermal_states": {
+              "Nominal": 2
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        },
+        {
+          "round": 3,
+          "order_index": 4,
+          "mode": "static_qos",
+          "gflops": 1282.7120999086526,
+          "calls": 12,
+          "fraction_err_elem_max": 8.671478785516651e-17,
+          "status_valid": true,
+          "status_error": null,
+          "runtime_status": {
+            "active_mode": "static_qos",
+            "requested_mode": "static_qos",
+            "sme_threads": 3,
+            "neon_threads": 15,
+            "detected_clusters": 0,
+            "placement_failed": false,
+            "qos_set_failures": 0,
+            "tier0_qos": "user-interactive",
+            "tier1_qos": "default",
+            "active_sme_count": 3,
+            "startup_duels": 0,
+            "startup_probe_ns": 0,
+            "solo_probe_ns": 0,
+            "wakeup_checks": 0,
+            "wakeup_reprobes": 0,
+            "watchdog_swaps": 0,
+            "overlap_retries": 0,
+            "probe_fallbacks": 0
+          },
+          "power": {
+            "mactop_version": "mactop version: v2.1.6",
+            "sample_count": 3,
+            "soc_w": 107.44477311608733,
+            "smc_confirmed_samples": 0,
+            "smc_w": null,
+            "gflops_per_soc_w": 11.93833876425764,
+            "gflops_per_smc_w": null,
+            "super_mhz": 4103.666666666667,
+            "performance_mhz": 4378.666666666667,
+            "thermal_states": {
+              "Nominal": 3
+            }
+          },
+          "dylib_sha256": "21f764a47f13575eeba3131e1e6ca7b51f7e43161a96165f15114c708055eb4b"
+        }
+      ]
+    }
+  }
+}

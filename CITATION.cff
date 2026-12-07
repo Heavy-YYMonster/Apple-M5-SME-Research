@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Cluster-Shared SME on Apple M5 Pro: Concurrency, Thread Placement, and Placement-Aware Claiming"
+message: "If you use this benchmark suite, analysis code, or M5 Pro datasets, please cite this work."
+type: software
+authors:
+  - given-names: Huanyu
+    family-names: Zhang
+    email: zhang@dyn.phys.s.u-tokyo.ac.jp
+    affiliation: "Department of Physics, The University of Tokyo, Hongo, Tokyo 113-0033, Japan"
+repository-code: "https://github.com/Heavy-YYMonster/Apple-M5-SME-Research"
+license: MIT
+keywords:
+  - Apple Silicon
+  - Apple M5 Pro
+  - Arm SME
+  - NEON
+  - microbenchmarking
+  - heterogeneous scheduling
+  - macOS XNU
+  - QoS
+date-released: "2026-12-07"
+version: "1.0.0"

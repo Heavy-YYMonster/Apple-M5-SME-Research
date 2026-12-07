@@ -1,0 +1,131 @@
+{
+  "experiment": "sustained_power_interleaved",
+  "started_jst": "2026-12-01T21:18:13+09:00",
+  "binary_sha256": "7fe056f1c174159a8440f4351f865141524aa28387dc8cfc7cf59f20276fc332",
+  "cpu_brand": "Apple M5 Pro",
+  "ncpu": 18,
+  "cpu_map": [
+    {
+      "cpu": 0,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 1,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 2,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 3,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 4,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 5,
+      "cluster": 0,
+      "type": "M"
+    },
+    {
+      "cpu": 6,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 7,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 8,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 9,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 10,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 11,
+      "cluster": 1,
+      "type": "M"
+    },
+    {
+      "cpu": 12,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 13,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 14,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 15,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 16,
+      "cluster": 2,
+      "type": "P"
+    },
+    {
+      "cpu": 17,
+      "cluster": 2,
+      "type": "P"
+    }
+  ],
+  "os": "27.3",
+  "os_build": "26C5047e",
+  "initial_power": {
+    "ac": true,
+    "mode": {
+      "powermode": "2"
+    },
+    "thermal": [
+      "Note: No thermal warning level has been recorded",
+      "Note: No performance warning level has been recorded",
+      "Note: No CPU power status has been recorded"
+    ],
+    "cpu_limited": false
+  },
+  "cases": [
+    "static-3+15",
+    "static-4+14",
+    "static-6+12",
+    "self-elect"
+  ],
+  "precisions": [
+    "FP64",
+    "FP32"
+  ],
+  "rounds": 3,
+  "seconds": 60,
+  "warmup_ms": 80,
+  "cooldown_s": 15.0,
+  "sme_inner": null,
+  "neon_inner": null,
+  "seed": 20261202,
+  "mactop": "/opt/homebrew/bin/mactop"
+}
