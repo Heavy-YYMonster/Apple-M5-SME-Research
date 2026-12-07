@@ -3,7 +3,7 @@
 Microbenchmarks, thread-placement traces, a hybrid SME + NEON DGEMM library, and the raw data behind the paper
 
 > **Cluster-Shared SME on Apple M5 Pro: Concurrency, Thread Placement, and Placement-Aware Claiming**
-> Huanyu Zhang, The University of Tokyo.
+> Huanyu Zhang, The University of Tokyo. *Manuscript under review.*
 
 
 The 18-core Apple M5 Pro has three CPU clusters, and each cluster shares one Arm SME (Scalable Matrix Extension) unit among its six cores. macOS places threads without knowing about these shared units. This repository measures what that costs, and shows how much a user-space pool that is aware of thread placement can win back.
