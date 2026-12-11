@@ -174,6 +174,10 @@ In `m5-pro-v2-20261203/dgemm_5rounds_4096_timing.json`, the `timing` rows come f
 └── LICENSE                  # MIT
 ```
 
+## Companion project
+
+If you need FP64 linear algebra beyond the CPU's 1.68 TFLOPS ceiling, see [**Metal-Ozaki-FP64**](https://github.com/Heavy-YYMonster/Metal-Ozaki-FP64), which pairs the public-API SME + NEON CPU kernels from this study with Metal 4 GPU Neural Accelerators via the Ozaki-II scheme—reaching 3.57–6.20 TFLOPS in FP64 DGEMM/ZGEMM and 9.1–16.2 TFLOPS in adaptive LU/Cholesky solvers on the same M5 Pro.
+
 ## License
 
 Released under the [MIT License](LICENSE).
